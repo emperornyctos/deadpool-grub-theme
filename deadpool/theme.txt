@@ -1,0 +1,74 @@
+title-text: ""
+desktop-color: "#08080b"
+desktop-image: "background.png"
+desktop-image-scale-method: "crop"
+desktop-image-h-align: "center"
+desktop-image-v-align: "center"
+
+terminal-font: "Tinos Regular 15"
+terminal-box: "menu_*.png"
+terminal-left: "10%"
+terminal-top: "10%"
+terminal-width: "80%"
+terminal-height: "80%"
+terminal-border: "0"
+
++ boot_menu {
+  left = 50%-280
+  top = 50%-180
+  width = 560
+  height = 350
+
+  item_font = "Tinos Regular 22"
+  selected_item_font = "Tinos Bold 22"
+  item_color = "#9a9aa6"
+  selected_item_color = "#f5f5f7"
+
+  icon_width = 0
+  icon_height = 0
+  item_icon_space = 0
+
+  item_height = 42
+  item_padding = 16
+  item_spacing = 6
+
+  menu_pixmap_style = "menu_*.png"
+  selected_item_pixmap_style = "select_*.png"
+
+  scrollbar = true
+  scrollbar_width = 2
+  scrollbar_thumb = "thumb_*.png"
+}
+
++ progress_bar {
+  id = "__timeout__"
+  left = 50%-280
+  top = 50%+186
+  width = 560
+  height = 2
+  show_text = false
+  bg_color = "#1c1c24"
+  fg_color = "#e50914"
+  border_color = "#1c1c24"
+}
+
++ label {
+  id = "__timeout__"
+  left = 50%-280
+  top = 50%+200
+  width = 560
+  align = "center"
+  font = "Tinos Regular 15"
+  color = "#8e8e99"
+  text = "booting in %d"
+}
+
++ label {
+  left = 0
+  top = 100%-38
+  width = 100%
+  align = "center"
+  font = "Tinos Regular 14"
+  color = "#6e6e7a"
+  text = "enter: boot    e: edit    c: console"
+}
